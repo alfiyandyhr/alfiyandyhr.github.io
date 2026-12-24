@@ -139,7 +139,7 @@
 					</figure>
 				</div>
 				<div class="col-sm-8">
-					<p><strong><font size="4">Cessna 172 Pitch Control with Fixed-Gain and Adaptive PID</font></strong></p>
+					<p><strong><font size="4">Cessna 172 Pitch Control with Fixed-Gain PID and Reinforcement Learning</font></strong></p>
 					<p>For MECH-6910T (Data-Driven Modeling and Control of Dynamic Systems) at HKUST in Fall 2024, I developed two types of proportional&ndash;integral&ndash;derivative (PID) controllers to track a commanded pitch angle in a simulated Cessna 172. I built a nonlinear six-degree-of-freedom flight dynamics model from first principles in MATLAB and Simulink, then trimmed and linearized it around steady, level flight to obtain a longitudinal state-space model. I tuned the fixed PID gains by hand and built a custom Gymnasium environment in Python to train an adaptive controller using Proximal Policy Optimization (PPO) with Stable-Baselines3 and PyTorch. The learned policy adjusted the PID gains based on pitch tracking error during the maneuver. In a Simulink pitch step test, one adaptive configuration reduced rise time from 0.28 to 0.12 seconds and overshoot from 4.40% to 4.23% compared with the fixed-gain tuning with the least overshoot. I also used FlightGear to visualize the fixed-gain pitch response.</p>
 					<p align="right">[<a href="https://github.com/alfiyandyhr/aircraft_pitch_control">Code</a>] [<a href="files/aircraft_pitch_control_project_report_alfi_hkust_2024.pdf">Document</a>]</p>
 				</div>
