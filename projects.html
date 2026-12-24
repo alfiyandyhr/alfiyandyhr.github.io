@@ -110,6 +110,22 @@
 
 			<div class="project-row">
 				<div>
+					<a href="img/projects/dcgan_airfoil_optimization.gif"><img alt="Animated walkthrough of the multi-objective airfoil optimization dashboard, showing the lift&ndash;drag trade-off and selected airfoil shapes" src="img/projects/dcgan_airfoil_optimization.gif" class="img-responsive center-block" width="1440" height="786"></a>
+				</div>
+				<div>
+					<p><strong><font size="4">DCGAN-based Sampling and CNN-based Geometric Filtering for Airfoil Optimization</font></strong><br>
+					<span class="small text-muted">October 2021 &ndash; July 2023</span></p>
+					<p class="project-description">For my master&rsquo;s thesis, I applied the deep learning techniques developed for high-dimensional wing design to two 2D transonic airfoil optimization problems. Starting from the RAE2822 airfoil, I varied 20 free-form deformation control points to minimize drag subject to a minimum lift requirement in the single-objective study and to explore the trade-off between lower drag and higher lift in the multi-objective study. A multilayer perceptron trained on computational fluid dynamics (CFD) results predicted aerodynamic performance during the NSGA-II search. I compared conventional Latin hypercube sampling with two approaches that used a deep convolutional generative adversarial network (DCGAN) to generate smoother initial airfoils. One also used a convolutional neural network (CNN) to screen out irregular shapes before running new CFD simulations. The combined approach converged fastest in both studies. Relative to the baseline, it reduced drag by 14.3% in the single-objective study and found separate designs with 16% lower drag and 58% higher lift in the multi-objective study.</p>
+					<p class="project-links">[<a href="files/master_alfi.pdf">Thesis</a>]
+						<span class="text-nowrap">[<a href="https://alfiyandyhr.github.io/airfoil_multi_obj_opt/">Multi-objective (GitHub Pages)</a>]</span>
+						<span class="text-nowrap">[<a href="https://airfoil-multi-obj-opt-alfi.onrender.com/">Multi-objective (Render)</a>]</span>
+						<span class="text-nowrap">[<a href="https://alfiyandyhr.github.io/airfoil_single_obj_opt/">Single-objective (GitHub Pages)</a>]</span>
+						<span class="text-nowrap">[<a href="https://airfoil-single-obj-opt-alfi.onrender.com/">Single-objective (Render)</a>]</span></p>
+				</div>
+			</div>
+
+			<div class="project-row">
+				<div>
 					<a href="img/projects/crm_opt.gif"><img src="img/projects/crm_opt.gif" class="img-responsive center-block"></a>
 				</div>
 				<div>
