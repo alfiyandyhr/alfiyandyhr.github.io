@@ -192,6 +192,18 @@
 
 			<div class="project-row">
 				<div>
+					<a href="img/projects/sod_shock_tube_superbee.pdf"><img alt="Sod shock tube density, velocity, and pressure profiles from the Superbee-limited solver compared with the exact solution" src="img/projects/sod_shock_tube_superbee.png" class="img-responsive center-block" width="1280" height="960" loading="lazy"></a>
+				</div>
+				<div>
+					<p><strong><font size="4">Roe&ndash;MUSCL Finite-Volume Solver for the Sod Shock Tube</font></strong><br>
+					<span class="small text-muted">Fall 2025</span></p>
+					<p class="project-description">For MATH5311 (Advanced Numerical Methods I) at HKUST, I built a conservative finite-volume solver in Python for the one-dimensional compressible Euler equations. I derived Roe&rsquo;s approximate Riemann flux from the Euler flux Jacobian and combined it with piecewise-linear MUSCL reconstruction and six total variation diminishing (TVD) slope limiters. I tested the solver on the Sod shock tube by comparing its density, velocity, and pressure profiles with the exact solution, which contains a shock, a contact discontinuity, and a rarefaction wave. I also measured pressure errors in the L<sup>1</sup> and L<sup>2</sup> norms across four grid resolutions. Superbee captured discontinuities sharply but steepened the rarefaction, while the monotonized central and van Leer limiters gave the lowest L<sup>1</sup> pressure errors on the finest grid. Through this project, I gained hands-on computational fluid dynamics (CFD) experience implementing shock-capturing schemes, controlling the time step with the CFL condition, verifying a solver against an exact benchmark, and assessing grid convergence.</p>
+					<p class="project-links">[<a href="https://github.com/alfiyandyhr/roe_muscl_fvm">Code</a>] [<a href="files/roe_muscl_fvm_math5311_report.pdf">Document</a>]</p>
+				</div>
+			</div>
+
+			<div class="project-row">
+				<div>
 					<figure>
 						<a href="img/projects/aircraft_pitch_control_adaptive_pid.png"><img alt="Simulink block diagram of a reinforcement learning policy adjusting PID gains in the aircraft pitch feedback loop" src="img/projects/aircraft_pitch_control_adaptive_pid.png" class="img-responsive center-block" width="2200" height="613"></a>
 						<figcaption class="small text-center">Reinforcement learning-based adaptive PID in Simulink</figcaption>
